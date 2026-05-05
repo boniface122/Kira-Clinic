@@ -1,0 +1,33 @@
+.photo{
+    text-align: center;
+}
+.hhh img{
+    width: 300px;
+    height: 200px;
+} 
+.hhh{
+    display: flex;
+    
+}
+.rr{
+    position: relative;
+    left: 150px;
+    top: 40px;
+}
+.basic img{
+    position: relative;
+    left: 800px;
+    top: 100px;
+} 
+.basic h2{
+    position: fixed;
+    top: 350px;
+}
+.basic h2 p{
+    position: fixed;
+    top: 350px;    
+}
+.basic img{
+    position: relative;
+    top: 100px;
+}
